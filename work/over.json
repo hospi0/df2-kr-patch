@@ -1,0 +1,2603 @@
+[
+ {
+  "id": "/0.BIN@117732",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 7,
+  "ja": "V組ヅ叩",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/0.BIN@17469",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 44,
+  "ja": "ボタンを押すと、このままゲームを開始します。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/0.BIN@17619",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 22,
+  "ja": "の空き容量が必要です。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/0.BIN@17838",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 18,
+  "ja": "ボタンを押したまま",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/0.BIN@17999",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 16,
+  "ja": "のバックアップの",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/0.BIN@18023",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 42,
+  "ja": "のバックアップの準備がまだできていません。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/0.BIN@183810",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 13,
+  "ja": "\u0010\u0010|註酢\u0012\u0012竹\u0010\u0010",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/0.BIN@184984",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 6,
+  "ja": "鋳鋳鋳",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/0.BIN@21160",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 43,
+  "ja": "%ld.データがありません                     ",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/0.BIN@51007",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 10,
+  "ja": "!\"W蚤天智",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@105168",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 10,
+  "ja": "\u0006\b佳\u0006\b欧\u0006\u000f",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@116656",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 10,
+  "ja": " 3ボーナス",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@116694",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 8,
+  "ja": "専攻の陣",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@116830",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "攻撃力がアップする　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@116894",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "耐久力がアップする　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@116916",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 62,
+  "ja": "散開の陣　　　　　　１列おきに並んだ陣形防御効果がアップする",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@117022",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "機動性がアップする　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@117086",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "特別な効果はない　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@117400",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 62,
+  "ja": "　 正列 　　 逆列 　第２戦列を前方に　　第１戦列を後方に配置",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@117442",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "第１戦列を後方に配置",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@117464",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 62,
+  "ja": "　 正列 　　 逆列 　第１戦列、第２戦列の順に配置　　　　　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@118040",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 62,
+  "ja": "武将技をつかう。    （ＭＰを消費します）　　　　　　　　　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@118168",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 62,
+  "ja": "陣形で決められている第２戦列に対してのみ命令をだす。　　　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@118232",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 62,
+  "ja": "陣形で決められている第１戦列に対してのみ命令をだす。　　　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@118338",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "敵武将を攻撃する。　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@146240",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 8,
+  "ja": "\u0006\u0006再\u0006\u0006災",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@37001",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "敵兵士を襲う　　　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@37088",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 41,
+  "ja": "５つの巨大な剣が　　敵陣を切り裂く　　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@37165",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "敵陣をじゅうりんする",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@37221",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "敵武将を飲み込む　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@37277",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "敵陣に降りそそぐ　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@37341",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "敵兵士を攻撃　　　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@37376",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 41,
+  "ja": "３つの巨大な剣が　　敵陣を切り裂く　　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@37465",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "敵兵士に降りそそぐ　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@37500",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 41,
+  "ja": "３つの水の玉が　　　敵武将を直接攻撃　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@37556",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 41,
+  "ja": "３つの火の玉が　　　敵武将を直接攻撃　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@37612",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 41,
+  "ja": "５つのダガーが　　　敵陣を切り裂く　　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@37668",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 41,
+  "ja": "自武将が　　　　　　１度に２回攻撃できる",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@37745",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "敵の命中率が半減　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@37780",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 41,
+  "ja": "３つのダガーが　　　敵陣を切り裂く　　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@37857",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "武将の攻撃力を強化　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@37892",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 41,
+  "ja": "３つの球状の光が　　敵武将を直接攻撃　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@37965",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "敵兵士を押し流す　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@38021",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "瞬時に消滅させる　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@38077",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "封じる　　　　　　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@38108",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 41,
+  "ja": "双方の武将のＨＰが　瞬時に１となる　　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@38185",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "速くなる　　　　　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@38216",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 41,
+  "ja": "武将のＭＰを　　　　回復させる　　　　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@38293",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "寝返らせる　　　　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@38376",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 41,
+  "ja": "武将のＨＰを　　　　回復させる　　　　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@38449",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "復活させる　　　　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@38505",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "木の精霊が襲う　　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@38561",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "火の精霊が襲う　　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@38592",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 41,
+  "ja": "敵兵士の一部に　　　次々に落雷する　　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@38669",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "水の精霊が襲う　　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@38721",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "敵兵士に降りそそぐ　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@38829",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "瞬時に消滅させる　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@38885",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "兵士を無差別に吸引　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@38916",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 41,
+  "ja": "５つの衝撃波が　　　敵陣を切り裂く　　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@38972",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 41,
+  "ja": "３つの衝撃波が　　　敵陣を切り裂く　　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@39161",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "大地の隆起が阻止　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@39196",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 41,
+  "ja": "２つの巨大植物が　　敵兵士をなぎ倒す　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@39252",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 41,
+  "ja": "３つの竜巻が　　　　敵兵士を吹き飛ばす　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@39329",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "兵士を無差別に襲う　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@39381",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "敵武将を襲う　　　　",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@39433",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "敵陣をじゅうりんする",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@39489",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "敵陣をじゅうりんする",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@39653",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "敵陣をじゅうりんする",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@59912",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 8,
+  "ja": "\u0006\u000e斗\u0006\u000e菟",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@64027",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 4,
+  "ja": "ドも",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@65911",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 4,
+  "ja": "ドも",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/BTL_MAIN.BIN@99816",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 10,
+  "ja": "\u0006\u000e芭\u0006\u0007吋A\u000b",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@101029",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 8,
+  "ja": "材料一覧",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@31471",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 7,
+  "ja": " 城情報",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@3308",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 134,
+  "ja": "　。「」、・ダバビブベボャュョッーアイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワンどずは　い",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@43756",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 16,
+  "ja": "を作成しますか？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@52416",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 71,
+  "ja": "　魔導書は、水晶２つで研究するのが基本ですわ。バーリーに教わりましたの",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@52964",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 47,
+  "ja": "　あ～ら、ワタシといいことしたいのぉ？　うふ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@55020",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 30,
+  "ja": "　胴着は、水晶２つで進化する。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@55132",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 34,
+  "ja": "　盾は、２つの鉱石で鍛えるもんだ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@56160",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 36,
+  "ja": "　雷の杖は、水晶２つで鍛えるものだ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@56576",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 71,
+  "ja": "　時々、右腕が言うことをきかないことがある。これも機械の体のせいだな。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@58032",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 98,
+  "ja": "　時々、頭が割れるように痛くなるのです。その時、若い男の顔が浮かぶのですが…、それが誰だかは…。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@60624",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 47,
+  "ja": "　あ～あ、本当はアタシ、誰と結婚するのかしら？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@63420",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 28,
+  "ja": "　あ～あ、やってらんねぇよ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@64616",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 32,
+  "ja": "　ヴぁにらちゃんで～す（変更）。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@71840",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 36,
+  "ja": "　な～んだ、たべものじゃ、ないんだ…",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@71900",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 36,
+  "ja": "　ふ～ん、飾りくらいにはなる、か…。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@73832",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 62,
+  "ja": "　ええ～っ、もってっちゃうんですかぁ…。くすん、残念ですぅ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@74944",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 43,
+  "ja": "　んしょ…んしょ…、わぁ～い、できたぁっ！",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@75248",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 22,
+  "ja": "　中々いい出来ですわ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@76540",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 74,
+  "ja": "　よ～し、まかしときな！ほーら、どうだい、山賊風の城だ。カッコいいだろ？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@76660",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 61,
+  "ja": "　中々いい出来ですわ。カトマンドゥ、手伝ってくれてありがと。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@76724",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 53,
+  "ja": "　よし、中々いい出来だ。シリン姉さんに見せたいな…。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@76780",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 26,
+  "ja": "　う～ん、中々いい出来ね。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@76808",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 24,
+  "ja": "　は～い、築城しました。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@79776",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 36,
+  "ja": "　アタシ、こ～ゆ～仕事、苦手なのよ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@79816",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 16,
+  "ja": "　あ～あ、失敗。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@97914",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 14,
+  "ja": "ハイランド王国",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@97948",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 16,
+  "ja": "トラッドノア王国",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@97982",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 12,
+  "ja": "トパーズ王国",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@98016",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 8,
+  "ja": "イズモ国",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@98050",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 10,
+  "ja": "ボザック国",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@98084",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 16,
+  "ja": "ファンダリア王国",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@98118",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 16,
+  "ja": "ムーンパレス王国",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@98152",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 14,
+  "ja": "トリスタン帝国",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@98186",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 14,
+  "ja": "ゼルドキア帝国",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@99598",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 28,
+  "ja": "報告：捕虜の状態を報告させる",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@99657",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 28,
+  "ja": "委任：築城の実行を全て任せる",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/NAI_MAIN.BIN@99712",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 28,
+  "ja": "　ｘｘｘｘｘｘが退院しました",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@18312",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 16,
+  "ja": "　いけいけぇ～！",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@18384",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 28,
+  "ja": "　みんなーっ、がんばろぉ～！",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@23628",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 26,
+  "ja": "　正々堂々の勝負をしよう！",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@23908",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 36,
+  "ja": "　………うう、やっぱり、こわいよぉ～",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@25000",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 32,
+  "ja": "　いっくぞぉ～～～～～～～っ！！",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@27140",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 70,
+  "ja": "　私の、この剣に、肩に、人々の幸せがかかっているんだ！負けられない！",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@28660",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 36,
+  "ja": "　はいはぁ～いっあたしがでまーすっ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@32496",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 34,
+  "ja": "　あ～あ…。調子悪いの。休むわね。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@32876",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 54,
+  "ja": "0　おまえたちのせいで、５年前の革命は失敗したんだ…。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@34472",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 72,
+  "ja": "0　５年前の内紛でケガしたの、あなたのせいですぅ。まだ、おこってますぅ！",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@34596",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 27,
+  "ja": "0　５年前の内紛の恨み……。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@34628",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 44,
+  "ja": "0　５年前の内紛の恨み、私は忘れていません！",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@36288",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 47,
+  "ja": "0　２念前、あんたに殴られた痛み、忘れてないぞ！",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@36676",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 103,
+  "ja": "1　ああ～、そのしるしはぁ…、猫十字のおねいさまですぅ！　あの時はありがとうございましたですぅ。ぺこ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@40296",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 36,
+  "ja": "　ふえぇ～ん、フィオーネお嬢様ぁ…。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@40632",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 51,
+  "ja": "　気にしてませんよ。さあ、正々堂々と戦いましょう！",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@41524",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 28,
+  "ja": "　ああ、正々堂々、いこうぜ！",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@41556",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 69,
+  "ja": "　お互い、正々堂々と決着をつけましょう！　猫十字の紋章に恥じぬように",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@52408",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 15,
+  "ja": "城防御力+%02d%%",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@78259",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 7,
+  "ja": "4ダミー",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@78294",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 14,
+  "ja": "ハイランド王国",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@78328",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 16,
+  "ja": "トラッドノア王国",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@78362",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 12,
+  "ja": "トパーズ王国",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@78396",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 8,
+  "ja": "イズモ国",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@78430",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 10,
+  "ja": "ボザック国",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@78464",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 16,
+  "ja": "ファンダリア王国",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@78498",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 16,
+  "ja": "ムーンパレス王国",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@78532",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 14,
+  "ja": "トリスタン帝国",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@78566",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 12,
+  "ja": "ゼルドキア軍",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@93561",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 4,
+  "ja": "＋】",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@93587",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 6,
+  "ja": "】【】",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@93603",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 4,
+  "ja": "【】",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@93615",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 4,
+  "ja": "【】",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@93691",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 6,
+  "ja": "＋】】",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/SPE_MAIN.BIN@93699",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 4,
+  "ja": "【【",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@100055",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 24,
+  "ja": "なっていただけませんか？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@100107",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 22,
+  "ja": "オレに力を貸してくれ！",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@100157",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 24,
+  "ja": "一緒に戦ってくれないか？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@100195",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 30,
+  "ja": "おれたちといっしょに戦おうぜ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@100255",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 14,
+  "ja": "ご協力します。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@100348",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 24,
+  "ja": "アンタになら力を貸すよ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@100447",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 18,
+  "ja": "きみの力になるよ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@100497",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 30,
+  "ja": "おう、もちろん、仲間になるぜ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@100553",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 34,
+  "ja": "仕方がない、協力してやるとするか。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@100675",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 36,
+  "ja": "たとえ火の中水の中でもお供します！！",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@100733",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 16,
+  "ja": "仲間になります。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@100832",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 16,
+  "ja": "お久しぶりです。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@100873",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 32,
+  "ja": "こんなところにいたら、危ないぞ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@100941",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 26,
+  "ja": "お母さんが心配してるわよ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@100991",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 24,
+  "ja": "わが力、お使いください。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@101047",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 22,
+  "ja": "発揮してみせましょう。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@101093",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 28,
+  "ja": "いいわ、一緒に戦いましょう。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@101147",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 30,
+  "ja": "仲間になるから仲良くしようぜ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@101207",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "微力ながら手伝おう。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@101287",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 16,
+  "ja": "当然のことだわ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@101333",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 18,
+  "ja": "協力いたしますわ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@101377",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 36,
+  "ja": "しょうがない、協力してあげましょう。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@101475",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 30,
+  "ja": "喜んで協力させていただきます。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@101620",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 24,
+  "ja": "もちろん、仲間になるわ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@101683",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 18,
+  "ja": "うむ、協力しよう。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@101737",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 24,
+  "ja": "もちろん、仲間になるよ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@101777",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 30,
+  "ja": "もちろん、協力させて頂きます。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@101835",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "しょうがないわねぇ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@101887",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 12,
+  "ja": "力になろう。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@101991",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 22,
+  "ja": "もちろん、協力するわ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@102049",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 12,
+  "ja": "協力しよう。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@102089",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 26,
+  "ja": "くれるなら、仲間になろう。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@102215",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 18,
+  "ja": "喜んで協力するよ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@102265",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 32,
+  "ja": "なりましたからな。協力しますぞ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@102487",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 30,
+  "ja": "報奨はたっぷりいただくからな。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@102539",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "手伝おうじゃないか。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@102615",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "協力させていただく。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@102691",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 26,
+  "ja": "あたしには窮屈すぎるのさ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@102755",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 14,
+  "ja": "ごめんなさい。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@102799",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 34,
+  "ja": "よく知らないので、信用できないわ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@102923",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 14,
+  "ja": "思えませんが？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@102955",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 22,
+  "ja": "私が忘れるとお思いか？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@103045",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 32,
+  "ja": "世の中を平和にするとは思えない。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@103093",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 26,
+  "ja": "今は戦う気がおきないんだ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@103171",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 26,
+  "ja": "カンスケ殿とは馬が合わぬ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@103363",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 18,
+  "ja": "え？　カンシンよ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@103462",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 34,
+  "ja": "わたくしのプライドが許しませんわ！",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@103511",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 22,
+  "ja": "まだ活動の時ではない。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@103569",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 14,
+  "ja": "ダメだってぇ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@103603",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "行く気はありません。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@103683",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 16,
+  "ja": "出られたもんだ！",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@103729",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 14,
+  "ja": "行きたくない。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@103769",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 18,
+  "ja": "すぐに消えうせよ！",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@103813",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 14,
+  "ja": "受けませんわ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@103881",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 22,
+  "ja": "働く気にはなれないね。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@103921",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 28,
+  "ja": "俺を捕まえにきたんだろうが。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@103991",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 16,
+  "ja": "男が嫌いなんだ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@104095",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 18,
+  "ja": "戦うつもりはない。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@104145",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "だれが仲間になるか！",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@104237",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "トリスタンの犬ども！",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@104509",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 12,
+  "ja": "今回は断る。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@104557",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 24,
+  "ja": "戻るつもりはありませんぞ",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@104597",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 26,
+  "ja": "トパーズなぞにいくもんか！",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@104639",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 22,
+  "ja": "今はその気じゃないね。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@104664",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 28,
+  "ja": "あ～ら、そう？　残念ねぇ…。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@104723",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 24,
+  "ja": "連絡してくれ。待ってる。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@104775",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 32,
+  "ja": "誘いが受けられないっていうの？！",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@105139",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 16,
+  "ja": "後悔しますわよ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@105189",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 8,
+  "ja": "残念ダ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@105247",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 24,
+  "ja": "食事に困らないのじゃぞ！",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@105272",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 59,
+  "ja": "ちぇ～っ、残念だなぁ。せっかく、友達になれると思ったのに…",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@105397",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "イイ度胸してるわね。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@105555",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 10,
+  "ja": "バカねぇ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@105632",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 55,
+  "ja": "ええ～！　そんなぁ。またマリーアさんにしかられますぅ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@105775",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 10,
+  "ja": "待ってる。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@105821",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 24,
+  "ja": "気が変わったら教えてね。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@105877",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 12,
+  "ja": "残念ですわ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@2118",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 7,
+  "ja": "優縫羨/",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@30604",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 28,
+  "ja": "  移動先を指定してください。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@40994",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 4,
+  "ja": "所属",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@73269",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 31,
+  "ja": "頒　城の太守をお選びください。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@76016",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 22,
+  "ja": "　%s、内政の時間です。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@77168",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 31,
+  "ja": "　%s師団が敵の城を攻撃します！",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@80819",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 32,
+  "ja": "D　%s様のレベルがあがりました。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@80888",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 22,
+  "ja": "　ＨＰがあがりました。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@80912",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 22,
+  "ja": "　ＭＰがあがりました。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@80936",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 24,
+  "ja": "　ＳＴＲがあがりました。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@80964",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 24,
+  "ja": "　ＩＮＴがあがりました。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@80992",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 24,
+  "ja": "　ＤＥＦがあがりました。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@81020",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 24,
+  "ja": "　ＢＬＤがあがりました。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@97010",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 35,
+  "ja": ".8%sさんよ、私と一緒に戦わないか？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@97083",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 24,
+  "ja": "仲間になってみないかい？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@97119",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 30,
+  "ja": "あたしたちのなかまにならない？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@97179",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 30,
+  "ja": "俺と一緒に名を上げてみないか？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@97219",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 28,
+  "ja": "お力を貸して貰えぬだろうか？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@97360",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 16,
+  "ja": "いい条件だろう？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@97421",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 6,
+  "ja": "うふ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@97445",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 28,
+  "ja": "わたしに従えば間違いないわ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@97499",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 18,
+  "ja": "共に戦いませんか？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@97608",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 18,
+  "ja": "しないでしょうね？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@97671",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 18,
+  "ja": "お仲間にならない？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@97699",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 30,
+  "ja": "わしらにご助勢いただけまいか。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@97751",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "悪いようにはしない。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@97799",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 14,
+  "ja": "よろしいかな？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@97816",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 35,
+  "ja": "%s殿、我々と共に戦おうではないか！",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@97833",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 18,
+  "ja": "戦おうではないか！",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@97887",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 14,
+  "ja": "一緒に戦おう。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@97967",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 32,
+  "ja": "お味方する気持ちはありませんか？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@98107",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 30,
+  "ja": "ひと暴れしてみる気はないかい？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@98147",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 26,
+  "ja": "お力を貸して貰えませんか？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@98199",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 8,
+  "ja": "どうだ？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@98223",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 10,
+  "ja": "入りなよ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@98257",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 30,
+  "ja": "歓迎するから、一緒にこないか？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@98307",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 34,
+  "ja": "この戦乱の世を静めてもらえないか？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@98377",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 18,
+  "ja": "戦ってくれないか？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@98443",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 24,
+  "ja": "入らない？　歓迎するよ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@98493",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 18,
+  "ja": "力にならねぇだか？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@98545",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 22,
+  "ja": "力を貸してくれないか？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@98595",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 24,
+  "ja": "力さえあれば歓迎するぜ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@98649",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 18,
+  "ja": "を紹介してやるぜ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@98697",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 36,
+  "ja": "アデルバッハ様とともに戦いましょう。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@98759",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "力をお貸しください。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@98797",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 28,
+  "ja": "一緒にトリスタンにくるんだ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@98857",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 36,
+  "ja": "きました。トリスタンにきてください。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@98909",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 24,
+  "ja": "地上の楽園をつくるのだ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@98957",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 32,
+  "ja": "レニ様の力になってもらえまいか？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@99007",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 34,
+  "ja": "わたしと一緒に戦ってくれませんか？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@99051",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 34,
+  "ja": "レニ様の力になってもらえませんか？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@99107",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 22,
+  "ja": "悪いようにはしないぞ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@99167",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 30,
+  "ja": "様にいじめられてみませんかぁ？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@99215",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 22,
+  "ja": "アタシが鍛えてやるぞ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@99251",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 28,
+  "ja": "僕と一緒に伝説を研究しない？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@99329",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 28,
+  "ja": "カエデ様のお婿様を捜さない？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@99387",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 24,
+  "ja": "だったら一緒ににきなよ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@99429",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 32,
+  "ja": "カエデ様のお婿様を探しましょう。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@99483",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "仕えてくださらぬか？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@99525",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 32,
+  "ja": "おいしいものが一杯食べられるよ。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@99591",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 20,
+  "ja": "私と一緒にきなさい。",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@99633",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 30,
+  "ja": "サニス様をもりたててくれぬか？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@99695",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 22,
+  "ja": "力になってくれないか？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@99733",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 26,
+  "ja": "ドーラ様に仕えてみないか？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@99785",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 24,
+  "ja": "手助けをしてくれないか？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@99865",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 24,
+  "ja": "力になってみる気、ない？",
+  "ko": "",
+  "why": ""
+ },
+ {
+  "id": "/TA_MAIN.BIN@99943",
+  "mode": "sjis",
+  "over": 0,
+  "budget": 24,
+  "ja": "いただけないでしょうか？",
+  "ko": "",
+  "why": ""
+ }
+]

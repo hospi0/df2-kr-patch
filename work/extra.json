@@ -1,0 +1,200 @@
+[
+ {
+  "file": "/TA_MAIN.BIN",
+  "off": 41032,
+  "max": 14,
+  "ja": "兵士  %3d/%-3d"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "off": 35300,
+  "max": 4,
+  "ja": "君主"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "off": 42880,
+  "max": 19,
+  "ja": "予備兵士 %3d/%-3d人"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "off": 42716,
+  "max": 38,
+  "ja": "左:－  右:＋  START:決定  B:キャンセル"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "off": 44032,
+  "max": 4,
+  "ja": "決定"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "off": 44040,
+  "max": 6,
+  "ja": "はずす"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "off": 49204,
+  "max": 7,
+  "ja": "残り0人"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "off": 57092,
+  "max": 23,
+  "ja": "出陣　　　　　　　　　 "
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "off": 17380,
+  "max": 4,
+  "ja": "太守"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "off": 3436,
+  "max": 6,
+  "ja": "は　い"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "off": 32848,
+  "max": 5,
+  "ja": "%3d人"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "off": 32856,
+  "max": 8,
+  "ja": "%2d/58個"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "off": 32868,
+  "max": 8,
+  "ja": "%2d/45個"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "off": 32880,
+  "max": 5,
+  "ja": "%4d人"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "off": 32888,
+  "max": 5,
+  "ja": "%4d回"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "off": 31904,
+  "max": 6,
+  "ja": "%s所属"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "off": 97880,
+  "max": 6,
+  "ja": "ダミー"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "off": 78260,
+  "max": 6,
+  "ja": "ダミー"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "off": 39532,
+  "max": 8,
+  "ja": "兵種一覧"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "off": 49804,
+  "max": 8,
+  "ja": "捕虜選択"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "off": 73272,
+  "max": 28,
+  "ja": "　城の太守をお選びください。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "off": 115284,
+  "max": 10,
+  "ja": "紅い森の党"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "off": 70568,
+  "max": 39,
+  "ja": "　重要捕虜は%sと一緒に|連れていきます。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "off": 72620,
+  "max": 42,
+  "ja": "　空城になるので捕虜は全員連れて行きます。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "off": 77732,
+  "max": 47,
+  "ja": "　%s師団が|洞窟に突入します！　よろしいですか？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "off": 78112,
+  "max": 65,
+  "ja": "全員が入城することができません。|入城する武将を選択してください。"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "off": 50504,
+  "max": 32,
+  "ja": "　私は、４８５年型タイプＡです。"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "off": 17000,
+  "max": 30,
+  "ja": "　でっかい花火をあげてやるぜ！"
+ },
+ {
+  "file": "/0.BIN",
+  "off": 21204,
+  "max": 44,
+  "ja": "%ld.%-12s  Lv:00  城:00  %02d/%02d %02d:%02d"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "off": 117208,
+  "max": 10,
+  "ja": " 第２戦列 "
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "off": 117220,
+  "max": 10,
+  "ja": " 第１戦列 "
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "off": 37008,
+  "max": 18,
+  "ja": "　%sが退院しました"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "off": 43584,
+  "max": 49,
+  "ja": "　現在%sを研究中です。|%d週間後に完成の予定です。"
+ }
+]

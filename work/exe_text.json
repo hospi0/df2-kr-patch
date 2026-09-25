@@ -1,0 +1,4573 @@
+[
+ {
+  "file": "/0.BIN",
+  "kind": "nul",
+  "off": 17116,
+  "max": 20,
+  "ja": "　　はい　　　いいえ"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "nul",
+  "off": 17140,
+  "max": 34,
+  "ja": "この記録を更新してよろしいですか？"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "nul",
+  "off": 17176,
+  "max": 30,
+  "ja": "データのバージョンが違います。"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "nul",
+  "off": 17208,
+  "max": 40,
+  "ja": "この記録ではゲームをスタートできません。"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "nul",
+  "off": 17252,
+  "max": 22,
+  "ja": "ロードに失敗しました。"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "nul",
+  "off": 17276,
+  "max": 20,
+  "ja": "保存が終了しました。"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "nul",
+  "off": 17300,
+  "max": 26,
+  "ja": "もう一度やり直して下さい。"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "nul",
+  "off": 17328,
+  "max": 44,
+  "ja": "記録を正しく保存することができませんでした。"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "nul",
+  "off": 17376,
+  "max": 16,
+  "ja": "恐れがあります。"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "nul",
+  "off": 17396,
+  "max": 36,
+  "ja": "電源を切ると記録を正しく保存できない"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "nul",
+  "off": 17436,
+  "max": 26,
+  "ja": "ゲームの記録を保存します。"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "nul",
+  "off": 17469,
+  "max": 44,
+  "ja": "ボタンを押すと、このままゲームを開始します。"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "nul",
+  "off": 17516,
+  "max": 30,
+  "ja": "ゲームを再スタートして下さい。"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "nul",
+  "off": 17548,
+  "max": 38,
+  "ja": "またはカートリッジＲＡＭにコピーして、"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "nul",
+  "off": 17588,
+  "max": 26,
+  "ja": "他のゲームの記録を消すか、"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "nul",
+  "off": 17619,
+  "max": 22,
+  "ja": "の空き容量が必要です。"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "nul",
+  "off": 17644,
+  "max": 34,
+  "ja": "このゲームの記録を保存するためには"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "nul",
+  "off": 17680,
+  "max": 32,
+  "ja": "記録を保存することはできません。"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "nul",
+  "off": 17716,
+  "max": 30,
+  "ja": "このままゲームを開始した場合、"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "nul",
+  "off": 17748,
+  "max": 30,
+  "ja": "保存データ管理画面へ進みます。"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "nul",
+  "off": 17780,
+  "max": 42,
+  "ja": "リセットボタンを押すと、セガサターン本体の"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "nul",
+  "off": 17838,
+  "max": 18,
+  "ja": "ボタンを押したまま"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "nul",
+  "off": 17860,
+  "max": 50,
+  "ja": "全ての記録を消してください。（初期化してください）"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "nul",
+  "off": 17912,
+  "max": 40,
+  "ja": "セガサターン本体の保存データ管理画面で、"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "nul",
+  "off": 17956,
+  "max": 26,
+  "ja": "準備がまだできていません。"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "nul",
+  "off": 17999,
+  "max": 16,
+  "ja": "のバックアップの"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "nul",
+  "off": 18023,
+  "max": 42,
+  "ja": "のバックアップの準備がまだできていません。"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "nul",
+  "off": 20932,
+  "max": 10,
+  "ja": "セーブ画面"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "nul",
+  "off": 20944,
+  "max": 10,
+  "ja": "本体ＲＡＭ"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "nul",
+  "off": 20956,
+  "max": 18,
+  "ja": "カートリッジＲＡＭ"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "scan",
+  "off": 21160,
+  "max": 43,
+  "ja": "%ld.データがありません                     "
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "nul",
+  "off": 26928,
+  "max": 10,
+  "ja": "ロード画面"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "nul",
+  "off": 47079,
+  "max": 4,
+  "ja": "ケ肓"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "scan",
+  "off": 51007,
+  "max": 10,
+  "ja": "\r!\"W蚤天智"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "scan",
+  "off": 117732,
+  "max": 7,
+  "ja": "V組ヅ叩"
+ },
+ {
+  "file": "/0.BIN",
+  "kind": "scan",
+  "off": 184984,
+  "max": 6,
+  "ja": "鋳鋳鋳"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "pad",
+  "off": 36376,
+  "max": 10,
+  "ja": "突  撃"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "pad",
+  "off": 36388,
+  "max": 10,
+  "ja": "防  壁"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "pad",
+  "off": 36400,
+  "max": 10,
+  "ja": "下  方"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "pad",
+  "off": 36412,
+  "max": 10,
+  "ja": "上  方"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "pad",
+  "off": 36424,
+  "max": 10,
+  "ja": "密  集"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "pad",
+  "off": 36436,
+  "max": 10,
+  "ja": "散  開"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "pad",
+  "off": 36448,
+  "max": 10,
+  "ja": "中央集中"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "pad",
+  "off": 36460,
+  "max": 10,
+  "ja": "上下分散"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "pad",
+  "off": 36472,
+  "max": 10,
+  "ja": "待  機"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "pad",
+  "off": 36484,
+  "max": 10,
+  "ja": "後  退"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "pad",
+  "off": 36496,
+  "max": 10,
+  "ja": "前  進"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "pad",
+  "off": 36508,
+  "max": 10,
+  "ja": "突  破"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 36520,
+  "max": 10,
+  "ja": "　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 36553,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 36609,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 36665,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 36721,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 36777,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 36833,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 36889,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 36945,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 37001,
+  "max": 20,
+  "ja": "敵兵士を襲う　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 37053,
+  "max": 20,
+  "ja": "敵武将を直接攻撃　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "scan",
+  "off": 37088,
+  "max": 41,
+  "ja": "５つの巨大な剣が　　\r敵陣を切り裂く　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 37109,
+  "max": 20,
+  "ja": "敵陣を切り裂く　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 37165,
+  "max": 20,
+  "ja": "敵陣をじゅうりんする"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 37221,
+  "max": 20,
+  "ja": "敵武将を飲み込む　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 37277,
+  "max": 20,
+  "ja": "敵陣に降りそそぐ　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 37341,
+  "max": 20,
+  "ja": "敵兵士を攻撃　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "scan",
+  "off": 37376,
+  "max": 41,
+  "ja": "３つの巨大な剣が　　\r敵陣を切り裂く　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 37397,
+  "max": 20,
+  "ja": "敵陣を切り裂く　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 37465,
+  "max": 20,
+  "ja": "敵兵士に降りそそぐ　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "scan",
+  "off": 37500,
+  "max": 41,
+  "ja": "３つの水の玉が　　　\r敵武将を直接攻撃　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 37521,
+  "max": 20,
+  "ja": "敵武将を直接攻撃　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "scan",
+  "off": 37556,
+  "max": 41,
+  "ja": "３つの火の玉が　　　\r敵武将を直接攻撃　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 37577,
+  "max": 20,
+  "ja": "敵武将を直接攻撃　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "scan",
+  "off": 37612,
+  "max": 41,
+  "ja": "５つのダガーが　　　\r敵陣を切り裂く　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 37633,
+  "max": 20,
+  "ja": "敵陣を切り裂く　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "scan",
+  "off": 37668,
+  "max": 41,
+  "ja": "自武将が　　　　　　\r１度に２回攻撃できる"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 37689,
+  "max": 20,
+  "ja": "１度に２回攻撃できる"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 37745,
+  "max": 20,
+  "ja": "敵の命中率が半減　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "scan",
+  "off": 37780,
+  "max": 41,
+  "ja": "３つのダガーが　　　\r敵陣を切り裂く　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 37801,
+  "max": 20,
+  "ja": "敵陣を切り裂く　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 37857,
+  "max": 20,
+  "ja": "武将の攻撃力を強化　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "scan",
+  "off": 37892,
+  "max": 41,
+  "ja": "３つの球状の光が　　\r敵武将を直接攻撃　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 37913,
+  "max": 20,
+  "ja": "敵武将を直接攻撃　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 37965,
+  "max": 20,
+  "ja": "敵兵士を押し流す　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 38021,
+  "max": 20,
+  "ja": "瞬時に消滅させる　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 38077,
+  "max": 20,
+  "ja": "封じる　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "scan",
+  "off": 38108,
+  "max": 41,
+  "ja": "双方の武将のＨＰが　\r瞬時に１となる　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 38129,
+  "max": 20,
+  "ja": "瞬時に１となる　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 38185,
+  "max": 20,
+  "ja": "速くなる　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "scan",
+  "off": 38216,
+  "max": 41,
+  "ja": "武将のＭＰを　　　　\r回復させる　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 38237,
+  "max": 20,
+  "ja": "回復させる　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 38293,
+  "max": 20,
+  "ja": "寝返らせる　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 38345,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "scan",
+  "off": 38376,
+  "max": 41,
+  "ja": "武将のＨＰを　　　　\r回復させる　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 38397,
+  "max": 20,
+  "ja": "回復させる　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 38449,
+  "max": 20,
+  "ja": "復活させる　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 38505,
+  "max": 20,
+  "ja": "木の精霊が襲う　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 38561,
+  "max": 20,
+  "ja": "火の精霊が襲う　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "scan",
+  "off": 38592,
+  "max": 41,
+  "ja": "敵兵士の一部に　　　\r次々に落雷する　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 38669,
+  "max": 20,
+  "ja": "水の精霊が襲う　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 38721,
+  "max": 20,
+  "ja": "敵兵士に降りそそぐ　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 38773,
+  "max": 20,
+  "ja": "敵兵士をなぎ倒す　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 38829,
+  "max": 20,
+  "ja": "瞬時に消滅させる　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 38885,
+  "max": 20,
+  "ja": "兵士を無差別に吸引　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "scan",
+  "off": 38916,
+  "max": 41,
+  "ja": "５つの衝撃波が　　　\r敵陣を切り裂く　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 38937,
+  "max": 20,
+  "ja": "敵陣を切り裂く　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "scan",
+  "off": 38972,
+  "max": 41,
+  "ja": "３つの衝撃波が　　　\r敵陣を切り裂く　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 38993,
+  "max": 20,
+  "ja": "敵陣を切り裂く　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 39049,
+  "max": 20,
+  "ja": "敵陣を切り裂く　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 39105,
+  "max": 20,
+  "ja": "敵陣を切り裂く　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 39161,
+  "max": 20,
+  "ja": "大地の隆起が阻止　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "scan",
+  "off": 39196,
+  "max": 41,
+  "ja": "２つの巨大植物が　　\r敵兵士をなぎ倒す　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 39217,
+  "max": 20,
+  "ja": "敵兵士をなぎ倒す　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "scan",
+  "off": 39252,
+  "max": 41,
+  "ja": "３つの竜巻が　　　　\r敵兵士を吹き飛ばす　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 39273,
+  "max": 20,
+  "ja": "敵兵士を吹き飛ばす　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 39329,
+  "max": 20,
+  "ja": "兵士を無差別に襲う　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 39381,
+  "max": 20,
+  "ja": "敵武将を襲う　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 39433,
+  "max": 20,
+  "ja": "敵陣をじゅうりんする"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 39489,
+  "max": 20,
+  "ja": "敵陣をじゅうりんする"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 39545,
+  "max": 20,
+  "ja": "敵武将を直接攻撃　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 39601,
+  "max": 20,
+  "ja": "敵武将を直接攻撃　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 39653,
+  "max": 20,
+  "ja": "敵陣をじゅうりんする"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 39705,
+  "max": 20,
+  "ja": "敵武将を直接攻撃　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 39761,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 64027,
+  "max": 4,
+  "ja": "ドも"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 65911,
+  "max": 4,
+  "ja": "ドも"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "scan",
+  "off": 93158,
+  "max": 10,
+  "ja": "[綻貼娩k\r>"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "scan",
+  "off": 116656,
+  "max": 10,
+  "ja": " 3ボーナス"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 116658,
+  "max": 8,
+  "ja": "ボーナス"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 116670,
+  "max": 8,
+  "ja": "ボーナス"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 116682,
+  "max": 8,
+  "ja": "ボーナス"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 116694,
+  "max": 8,
+  "ja": "専攻の陣"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 116830,
+  "max": 20,
+  "ja": "攻撃力がアップする　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 116894,
+  "max": 20,
+  "ja": "耐久力がアップする　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "scan",
+  "off": 116916,
+  "max": 62,
+  "ja": "散開の陣　　　　　　\r１列おきに並んだ陣形\r防御効果がアップする"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 116958,
+  "max": 20,
+  "ja": "防御効果がアップする"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 117022,
+  "max": 20,
+  "ja": "機動性がアップする　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 117086,
+  "max": 20,
+  "ja": "特別な効果はない　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 117150,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "scan",
+  "off": 117400,
+  "max": 62,
+  "ja": "　 正列 　　 逆列 　\r第２戦列を前方に　　\r第１戦列を後方に配置"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 117442,
+  "max": 20,
+  "ja": "第１戦列を後方に配置"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "scan",
+  "off": 117464,
+  "max": 62,
+  "ja": "　 正列 　　 逆列 　\r第１戦列、第２戦列の\r順に配置　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 117506,
+  "max": 20,
+  "ja": "順に配置　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 117580,
+  "max": 10,
+  "ja": "　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 117642,
+  "max": 12,
+  "ja": "　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 117698,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 117762,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 117826,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 117890,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 117954,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 118018,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "scan",
+  "off": 118040,
+  "max": 62,
+  "ja": "武将技をつかう。    \r（ＭＰを消費します）\r　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 118082,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 118146,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "scan",
+  "off": 118168,
+  "max": 62,
+  "ja": "陣形で決められている\r第２戦列に対してのみ\r命令をだす。　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 118210,
+  "max": 20,
+  "ja": "命令をだす。　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "scan",
+  "off": 118232,
+  "max": 62,
+  "ja": "陣形で決められている\r第１戦列に対してのみ\r命令をだす。　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 118274,
+  "max": 20,
+  "ja": "命令をだす。　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 118338,
+  "max": 20,
+  "ja": "敵武将を攻撃する。　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 118402,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 118466,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 118530,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 118594,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 118658,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 118722,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 118786,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 118850,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 118914,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 118978,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 119042,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 119114,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 119186,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 119258,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 119330,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 119402,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 119474,
+  "max": 20,
+  "ja": "　　　　　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "nul",
+  "off": 122880,
+  "max": 12,
+  "ja": "　　　　　　"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "scan",
+  "off": 138256,
+  "max": 9,
+  "ja": "9形塗度4`"
+ },
+ {
+  "file": "/BTL_MAIN.BIN",
+  "kind": "scan",
+  "off": 138472,
+  "max": 9,
+  "ja": "9形塗度<`"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "scan",
+  "off": 3115,
+  "max": 327,
+  "ja": ">！？女…‥でをがぎだげごゃゅょっ見あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわんばぱ[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][]　。「」、・ダバビブベボャュョッーアイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワンどずは　い"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 3308,
+  "max": 134,
+  "ja": "　。「」、・ダバビブベボャュョッーアイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワンどずは　い"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 3444,
+  "max": 6,
+  "ja": "いいえ"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 7240,
+  "max": 4,
+  "ja": "築城"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 7256,
+  "max": 4,
+  "ja": "戻る"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 7264,
+  "max": 10,
+  "ja": "全体マップ"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 14848,
+  "max": 6,
+  "ja": "はずす"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 14856,
+  "max": 4,
+  "ja": "戻る"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 15432,
+  "max": 36,
+  "ja": "武将に与えるアイテムを選んでください"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 15472,
+  "max": 24,
+  "ja": "どの武器を装備しますか？"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 15500,
+  "max": 24,
+  "ja": "どの装飾を装備しますか？"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 15528,
+  "max": 30,
+  "ja": "現在所有している研究材料です。"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 17378,
+  "max": 6,
+  "ja": "沺太守"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 17385,
+  "max": 4,
+  "ja": "師団"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 17390,
+  "max": 4,
+  "ja": "武将"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 17395,
+  "max": 4,
+  "ja": "入院"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 17400,
+  "max": 4,
+  "ja": "捕虜"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 17405,
+  "max": 4,
+  "ja": "放浪"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 17410,
+  "max": 4,
+  "ja": "死亡"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 17415,
+  "max": 4,
+  "ja": "君主"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 19068,
+  "max": 8,
+  "ja": "名前順　"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 19080,
+  "max": 8,
+  "ja": "レベル順"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 19092,
+  "max": 8,
+  "ja": "城名順　"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 19130,
+  "max": 4,
+  "ja": "師団"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 23480,
+  "max": 10,
+  "ja": "ハイランド"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 23497,
+  "max": 12,
+  "ja": "トラッドノア"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 23514,
+  "max": 8,
+  "ja": "トパーズ"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 23531,
+  "max": 6,
+  "ja": "イズモ"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 23548,
+  "max": 8,
+  "ja": "ボザック"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 23565,
+  "max": 12,
+  "ja": "ファンダリア"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 23582,
+  "max": 12,
+  "ja": "ムーンパレス"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 23599,
+  "max": 10,
+  "ja": "トリスタン"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 23616,
+  "max": 10,
+  "ja": "ゼルドキア"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 23633,
+  "max": 6,
+  "ja": "無所属"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 23650,
+  "max": 4,
+  "ja": "不明"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 23667,
+  "max": 4,
+  "ja": "中立"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 23740,
+  "max": 16,
+  "ja": "アカイモリノトウ"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 23760,
+  "max": 6,
+  "ja": "反乱軍"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 23824,
+  "max": 8,
+  "ja": "兵種一覧"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 23836,
+  "max": 8,
+  "ja": "魔法一覧"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 23848,
+  "max": 8,
+  "ja": "戻　　る"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 27952,
+  "max": 4,
+  "ja": "　　"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 27960,
+  "max": 4,
+  "ja": "委任"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 27968,
+  "max": 4,
+  "ja": "報告"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "scan",
+  "off": 31471,
+  "max": 7,
+  "ja": " 城情報"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 31472,
+  "max": 6,
+  "ja": "城情報"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 31488,
+  "max": 4,
+  "ja": "戻る"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 31496,
+  "max": 10,
+  "ja": "全体マップ"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 32828,
+  "max": 18,
+  "ja": "　１年　１月　１週"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "scan",
+  "off": 37006,
+  "max": 20,
+  "ja": "`s　%sが退院しました"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "scan",
+  "off": 43582,
+  "max": 51,
+  "ja": "^d　現在%sを研究中です。\r%d週間後に完成の予定です。"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 43736,
+  "max": 6,
+  "ja": "は　い"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 43744,
+  "max": 6,
+  "ja": "いいえ"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 43756,
+  "max": 16,
+  "ja": "を作成しますか？"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 49448,
+  "max": 4,
+  "ja": "戻る"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "scan",
+  "off": 52416,
+  "max": 71,
+  "ja": "　魔導書は、水晶２つで研究するのが\r基本ですわ。バーリーに教わりましたの"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "scan",
+  "off": 52964,
+  "max": 47,
+  "ja": "　あ～ら、ワタシと\rいいことしたいのぉ？　うふ。"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "scan",
+  "off": 55020,
+  "max": 30,
+  "ja": "　胴着は、水晶２つで進化する。"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "scan",
+  "off": 55132,
+  "max": 34,
+  "ja": "　盾は、２つの鉱石で鍛えるもんだ。"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "scan",
+  "off": 56160,
+  "max": 36,
+  "ja": "　雷の杖は、水晶２つで鍛えるものだ。"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "scan",
+  "off": 56576,
+  "max": 71,
+  "ja": "　時々、右腕が言うことをきかないこと\rがある。これも機械の体のせいだな。"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "scan",
+  "off": 58032,
+  "max": 98,
+  "ja": "　時々、頭が割れるように痛くなるの\rです。その時、若い男の顔が浮かぶの\rですが…、それが誰だかは…。"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "scan",
+  "off": 60624,
+  "max": 47,
+  "ja": "　あ～あ、本当はアタシ、\r誰と結婚するのかしら？"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "scan",
+  "off": 63420,
+  "max": 28,
+  "ja": "　あ～あ、やってらんねぇよ。"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "scan",
+  "off": 64616,
+  "max": 32,
+  "ja": "　ヴぁにらちゃんで～す（変更）。"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "scan",
+  "off": 71840,
+  "max": 36,
+  "ja": "　な～んだ、たべものじゃ、ないんだ…"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "scan",
+  "off": 71900,
+  "max": 36,
+  "ja": "　ふ～ん、飾りくらいにはなる、か…。"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "scan",
+  "off": 73832,
+  "max": 62,
+  "ja": "　ええ～っ、\rもってっちゃうんですかぁ…。\rくすん、残念ですぅ。"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "scan",
+  "off": 74944,
+  "max": 43,
+  "ja": "　んしょ…んしょ…、\rわぁ～い、できたぁっ！"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "scan",
+  "off": 75248,
+  "max": 22,
+  "ja": "　中々いい出来ですわ。"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "scan",
+  "off": 76540,
+  "max": 74,
+  "ja": "　よ～し、まかしときな！\rほーら、どうだい、山賊風の城だ。\rカッコいいだろ？"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "scan",
+  "off": 76660,
+  "max": 61,
+  "ja": "　中々いい出来ですわ。\rカトマンドゥ、手伝ってくれてありがと。"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "scan",
+  "off": 76724,
+  "max": 53,
+  "ja": "　よし、中々いい出来だ。\rシリン姉さんに見せたいな…。"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "scan",
+  "off": 76780,
+  "max": 26,
+  "ja": "　う～ん、中々いい出来ね。"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "scan",
+  "off": 76808,
+  "max": 24,
+  "ja": "　は～い、築城しました。"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "scan",
+  "off": 79776,
+  "max": 36,
+  "ja": "　アタシ、こ～ゆ～仕事、苦手なのよ。"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "scan",
+  "off": 79816,
+  "max": 16,
+  "ja": "　あ～あ、失敗。"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 97264,
+  "max": 10,
+  "ja": "紅い森の党"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 97281,
+  "max": 6,
+  "ja": "反乱軍"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 97298,
+  "max": 12,
+  "ja": "トパーズ王国"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 97315,
+  "max": 16,
+  "ja": "ファンダリア王国"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 97332,
+  "max": 34,
+  "ja": "　この城を築城してよろしいですか？"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "scan",
+  "off": 97878,
+  "max": 8,
+  "ja": "#<ダミー"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 97880,
+  "max": 6,
+  "ja": "ダミー"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 97898,
+  "max": 6,
+  "ja": "ダミー"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 97914,
+  "max": 14,
+  "ja": "ハイランド王国"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 97932,
+  "max": 10,
+  "ja": "エーベルス"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 97948,
+  "max": 16,
+  "ja": "トラッドノア王国"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 97966,
+  "max": 6,
+  "ja": "サニス"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 97982,
+  "max": 12,
+  "ja": "トパーズ王国"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 98000,
+  "max": 6,
+  "ja": "シェン"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 98016,
+  "max": 8,
+  "ja": "イズモ国"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 98034,
+  "max": 6,
+  "ja": "カエデ"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 98050,
+  "max": 10,
+  "ja": "ボザック国"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 98068,
+  "max": 8,
+  "ja": "ガンガス"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 98084,
+  "max": 16,
+  "ja": "ファンダリア王国"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 98102,
+  "max": 6,
+  "ja": "バーツ"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 98118,
+  "max": 16,
+  "ja": "ムーンパレス王国"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 98136,
+  "max": 4,
+  "ja": "レニ"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 98152,
+  "max": 14,
+  "ja": "トリスタン帝国"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 98170,
+  "max": 12,
+  "ja": "アデルバッハ"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 98186,
+  "max": 14,
+  "ja": "ゼルドキア帝国"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 98254,
+  "max": 6,
+  "ja": "反乱軍"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 99598,
+  "max": 28,
+  "ja": "報告：捕虜の状態を報告させる"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 99657,
+  "max": 28,
+  "ja": "委任：築城の実行を全て任せる"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "scan",
+  "off": 99712,
+  "max": 28,
+  "ja": "　ｘｘｘｘｘｘが退院しました"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 101029,
+  "max": 8,
+  "ja": "材料一覧"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 101080,
+  "max": 24,
+  "ja": "　何の研究を行いますか。"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 101108,
+  "max": 30,
+  "ja": "　研究材料を選択してください。"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 101140,
+  "max": 30,
+  "ja": "　最終材料を選択してください。"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 101172,
+  "max": 22,
+  "ja": "　研究を開始しますか？"
+ },
+ {
+  "file": "/NAI_MAIN.BIN",
+  "kind": "nul",
+  "off": 101196,
+  "max": 28,
+  "ja": "　どのアイテムを作りますか？"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "scan",
+  "off": 3167,
+  "max": 322,
+  "ja": "r！？女…‥でをがぎだげごゃゅょっ見あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわんばぱ[][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][][]　。「」、・ダバビブベボャュョッーアイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワンどず/"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 12312,
+  "max": 4,
+  "ja": "太守"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 12317,
+  "max": 4,
+  "ja": "師団"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 12322,
+  "max": 4,
+  "ja": "武将"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 12327,
+  "max": 4,
+  "ja": "入院"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 12332,
+  "max": 4,
+  "ja": "捕虜"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 12337,
+  "max": 4,
+  "ja": "放浪"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 12342,
+  "max": 4,
+  "ja": "死亡"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 12347,
+  "max": 4,
+  "ja": "君主"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 12352,
+  "max": 10,
+  "ja": "ハイランド"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 12365,
+  "max": 12,
+  "ja": "トラッドノア"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 12378,
+  "max": 8,
+  "ja": "トパーズ"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 12391,
+  "max": 6,
+  "ja": "イズモ"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 12404,
+  "max": 8,
+  "ja": "ボザック"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 12417,
+  "max": 12,
+  "ja": "ファンダリア"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 12430,
+  "max": 12,
+  "ja": "ムーンパレス"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 12443,
+  "max": 10,
+  "ja": "トリスタン"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 12456,
+  "max": 10,
+  "ja": "ゼルドキア"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 12469,
+  "max": 6,
+  "ja": "無所属"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 12482,
+  "max": 4,
+  "ja": "不明"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 12495,
+  "max": 4,
+  "ja": "中立"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 12528,
+  "max": 16,
+  "ja": "アカイモリノトウ"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 12548,
+  "max": 6,
+  "ja": "反乱軍"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 12668,
+  "max": 8,
+  "ja": "兵種一覧"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 12680,
+  "max": 8,
+  "ja": "魔法一覧"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 12692,
+  "max": 8,
+  "ja": "戻　　る"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "scan",
+  "off": 18312,
+  "max": 16,
+  "ja": "　いけいけぇ～！"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "scan",
+  "off": 18384,
+  "max": 28,
+  "ja": "　みんなーっ、がんばろぉ～！"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "scan",
+  "off": 23628,
+  "max": 26,
+  "ja": "　正々堂々の勝負をしよう！"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "scan",
+  "off": 23908,
+  "max": 36,
+  "ja": "　………うう、やっぱり、こわいよぉ～"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "scan",
+  "off": 25000,
+  "max": 32,
+  "ja": "　いっくぞぉ～～～～～～～っ！！"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "scan",
+  "off": 27140,
+  "max": 70,
+  "ja": "　私の、この剣に、肩に、\r人々の幸せがかかっているんだ！\r負けられない！"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "scan",
+  "off": 28660,
+  "max": 36,
+  "ja": "　はいはぁ～いっあたしがでまーすっ。"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "scan",
+  "off": 32496,
+  "max": 34,
+  "ja": "　あ～あ…。調子悪いの。休むわね。"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "scan",
+  "off": 32876,
+  "max": 54,
+  "ja": "0　おまえたちのせいで、５年前の革命は\r失敗したんだ…。"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "scan",
+  "off": 34472,
+  "max": 72,
+  "ja": "0　５年前の内紛でケガしたの、あなたの\rせいですぅ。まだ、おこってますぅ！"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "scan",
+  "off": 34596,
+  "max": 27,
+  "ja": "0　５年前の内紛の恨み……。"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "scan",
+  "off": 34628,
+  "max": 44,
+  "ja": "0　５年前の内紛の恨み、\r私は忘れていません！"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "scan",
+  "off": 36288,
+  "max": 47,
+  "ja": "0　２念前、あんたに殴られた痛み、忘れてないぞ！"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "scan",
+  "off": 36676,
+  "max": 103,
+  "ja": "1　ああ～、そのしるしはぁ…、猫十字の\rおねいさまですぅ！　あの時はありがと\rうございましたですぅ。ぺこ。"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "scan",
+  "off": 40296,
+  "max": 36,
+  "ja": "　ふえぇ～ん、フィオーネお嬢様ぁ…。"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "scan",
+  "off": 40632,
+  "max": 51,
+  "ja": "　気にしてませんよ。さあ、正々堂々\rと戦いましょう！"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "scan",
+  "off": 41524,
+  "max": 28,
+  "ja": "　ああ、正々堂々、いこうぜ！"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "scan",
+  "off": 41556,
+  "max": 69,
+  "ja": "　お互い、正々堂々と決着をつけま\rしょう！　猫十字の紋章に恥じぬように"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "scan",
+  "off": 52408,
+  "max": 15,
+  "ja": "城防御力+%02d%%"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 77712,
+  "max": 10,
+  "ja": "紅い森の党"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "scan",
+  "off": 78259,
+  "max": 7,
+  "ja": "4ダミー"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 78260,
+  "max": 6,
+  "ja": "ダミー"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 78278,
+  "max": 6,
+  "ja": "ダミー"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 78294,
+  "max": 14,
+  "ja": "ハイランド王国"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 78312,
+  "max": 10,
+  "ja": "エーベルス"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 78328,
+  "max": 16,
+  "ja": "トラッドノア王国"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 78346,
+  "max": 6,
+  "ja": "サニス"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 78362,
+  "max": 12,
+  "ja": "トパーズ王国"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 78380,
+  "max": 6,
+  "ja": "シェン"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 78396,
+  "max": 8,
+  "ja": "イズモ国"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 78414,
+  "max": 6,
+  "ja": "カエデ"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 78430,
+  "max": 10,
+  "ja": "ボザック国"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 78448,
+  "max": 8,
+  "ja": "ガンガス"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 78464,
+  "max": 16,
+  "ja": "ファンダリア王国"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 78482,
+  "max": 6,
+  "ja": "バーツ"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 78498,
+  "max": 16,
+  "ja": "ムーンパレス王国"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 78516,
+  "max": 4,
+  "ja": "レニ"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 78532,
+  "max": 14,
+  "ja": "トリスタン帝国"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 78550,
+  "max": 12,
+  "ja": "アデルバッハ"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 78566,
+  "max": 12,
+  "ja": "ゼルドキア軍"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 78584,
+  "max": 4,
+  "ja": "不明"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 78600,
+  "max": 6,
+  "ja": "無所属"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 78618,
+  "max": 4,
+  "ja": "不明"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 78634,
+  "max": 4,
+  "ja": "不明"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 78652,
+  "max": 4,
+  "ja": "不明"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 93561,
+  "max": 4,
+  "ja": "＋】"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 93587,
+  "max": 6,
+  "ja": "】【】"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 93603,
+  "max": 4,
+  "ja": "【】"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 93615,
+  "max": 4,
+  "ja": "【】"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 93691,
+  "max": 6,
+  "ja": "＋】】"
+ },
+ {
+  "file": "/SPE_MAIN.BIN",
+  "kind": "nul",
+  "off": 93699,
+  "max": 4,
+  "ja": "【【"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "scan",
+  "off": 2118,
+  "max": 7,
+  "ja": "優縫羨/"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 28833,
+  "max": 4,
+  "ja": "終了"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 28856,
+  "max": 4,
+  "ja": "終了"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 28876,
+  "max": 4,
+  "ja": "終了"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 28896,
+  "max": 4,
+  "ja": "終了"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 28924,
+  "max": 4,
+  "ja": "終了"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 28932,
+  "max": 10,
+  "ja": "紅い森の党"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 28944,
+  "max": 6,
+  "ja": "反乱軍"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 28952,
+  "max": 6,
+  "ja": "無所属"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 28960,
+  "max": 14,
+  "ja": "ゼルドキア帝国"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 28976,
+  "max": 14,
+  "ja": "トリスタン帝国"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 28992,
+  "max": 16,
+  "ja": "ムーンパレス王国"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29012,
+  "max": 16,
+  "ja": "ファンダリア王国"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29032,
+  "max": 10,
+  "ja": "ボザック国"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29044,
+  "max": 8,
+  "ja": "イズモ国"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29056,
+  "max": 12,
+  "ja": "トパーズ王国"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29072,
+  "max": 16,
+  "ja": "トラッドノア王国"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29092,
+  "max": 14,
+  "ja": "ハイランド王国"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29116,
+  "max": 6,
+  "ja": "中立国"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29124,
+  "max": 4,
+  "ja": "不明"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29132,
+  "max": 10,
+  "ja": "ゼルドキア"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29144,
+  "max": 10,
+  "ja": "トリスタン"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29156,
+  "max": 12,
+  "ja": "ムーンパレス"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29172,
+  "max": 12,
+  "ja": "ファンダリア"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29188,
+  "max": 8,
+  "ja": "ボザック"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29200,
+  "max": 6,
+  "ja": "イズモ"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29208,
+  "max": 8,
+  "ja": "トパーズ"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29220,
+  "max": 12,
+  "ja": "トラッドノア"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29236,
+  "max": 10,
+  "ja": "ハイランド"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29248,
+  "max": 4,
+  "ja": "なし"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29256,
+  "max": 10,
+  "ja": "グランデル"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29268,
+  "max": 12,
+  "ja": "アデルバッハ"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29284,
+  "max": 4,
+  "ja": "レニ"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29292,
+  "max": 6,
+  "ja": "バーツ"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29300,
+  "max": 8,
+  "ja": "ガンガス"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29312,
+  "max": 6,
+  "ja": "カエデ"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29320,
+  "max": 6,
+  "ja": "シェン"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29328,
+  "max": 6,
+  "ja": "サニス"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29336,
+  "max": 10,
+  "ja": "エーベルス"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29348,
+  "max": 6,
+  "ja": "いいえ"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29356,
+  "max": 4,
+  "ja": "はい"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29364,
+  "max": 4,
+  "ja": "解散"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29372,
+  "max": 8,
+  "ja": "兵種変更"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29384,
+  "max": 4,
+  "ja": "補充"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29392,
+  "max": 6,
+  "ja": "目的地"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29400,
+  "max": 8,
+  "ja": "目的変更"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29412,
+  "max": 8,
+  "ja": "捕虜情報"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29424,
+  "max": 8,
+  "ja": "太守任命"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29436,
+  "max": 4,
+  "ja": "徴兵"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29444,
+  "max": 4,
+  "ja": "出陣"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29452,
+  "max": 8,
+  "ja": "武将情報"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29464,
+  "max": 4,
+  "ja": "記録"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29472,
+  "max": 8,
+  "ja": "勢力地図"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29484,
+  "max": 8,
+  "ja": "場所検索"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29496,
+  "max": 8,
+  "ja": "武将検索"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29508,
+  "max": 8,
+  "ja": "師団検索"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29520,
+  "max": 8,
+  "ja": "探検命令"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29532,
+  "max": 8,
+  "ja": "入城命令"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29544,
+  "max": 8,
+  "ja": "師団情報"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29556,
+  "max": 8,
+  "ja": "師団命令"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29568,
+  "max": 8,
+  "ja": "場所情報"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29580,
+  "max": 6,
+  "ja": "城情報"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 29588,
+  "max": 6,
+  "ja": "城命令"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "scan",
+  "off": 30604,
+  "max": 28,
+  "ja": "  移動先を指定してください。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 30606,
+  "max": 26,
+  "ja": "移動先を指定してください。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 31608,
+  "max": 4,
+  "ja": "師団"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 31652,
+  "max": 16,
+  "ja": "所属：紅い森の党"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 31672,
+  "max": 12,
+  "ja": "所属：反乱軍"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 33696,
+  "max": 6,
+  "ja": "師団長"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 33704,
+  "max": 4,
+  "ja": "武将"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 33712,
+  "max": 4,
+  "ja": "場所"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 33720,
+  "max": 4,
+  "ja": "捕虜"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 35308,
+  "max": 4,
+  "ja": "太守"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 35324,
+  "max": 16,
+  "ja": "アカイモリノトウ"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 35344,
+  "max": 12,
+  "ja": "ハンラングン"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "scan",
+  "off": 39531,
+  "max": 9,
+  "ja": "d兵種一覧"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 39532,
+  "max": 8,
+  "ja": "兵種一覧"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 39544,
+  "max": 8,
+  "ja": "魔法一覧"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 39556,
+  "max": 4,
+  "ja": "戻る"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 40964,
+  "max": 14,
+  "ja": "紅い森の党所属"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 40980,
+  "max": 10,
+  "ja": "反乱軍所属"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 40994,
+  "max": 4,
+  "ja": "所属"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 41072,
+  "max": 10,
+  "ja": "太守：　　"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 41084,
+  "max": 6,
+  "ja": "君主："
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 42744,
+  "max": 10,
+  "ja": "キャンセル"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "scan",
+  "off": 42879,
+  "max": 20,
+  "ja": "d予備兵士 %3d/%-3d人"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 44040,
+  "max": 6,
+  "ja": "はずす"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 54112,
+  "max": 8,
+  "ja": "兵士数順"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 54124,
+  "max": 8,
+  "ja": "レベル順"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 54136,
+  "max": 8,
+  "ja": "名前順　"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 54148,
+  "max": 8,
+  "ja": "ＳＴＲ順"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 54160,
+  "max": 8,
+  "ja": "師団編成"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 72664,
+  "max": 32,
+  "ja": "　捕虜の武将を連れて行きますか？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "scan",
+  "off": 73269,
+  "max": 31,
+  "ja": "\r頒　城の太守をお選びください。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "scan",
+  "off": 76016,
+  "max": 22,
+  "ja": "　%s、内政の時間です。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "scan",
+  "off": 77168,
+  "max": 31,
+  "ja": "　%s師団が\r敵の城を攻撃します！"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 77743,
+  "max": 36,
+  "ja": "洞窟に突入します！　よろしいですか？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "scan",
+  "off": 80819,
+  "max": 32,
+  "ja": "D　%s様の\rレベルがあがりました。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "scan",
+  "off": 80888,
+  "max": 22,
+  "ja": "　ＨＰがあがりました。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "scan",
+  "off": 80912,
+  "max": 22,
+  "ja": "　ＭＰがあがりました。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "scan",
+  "off": 80936,
+  "max": 24,
+  "ja": "　ＳＴＲがあがりました。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "scan",
+  "off": 80964,
+  "max": 24,
+  "ja": "　ＩＮＴがあがりました。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "scan",
+  "off": 80992,
+  "max": 24,
+  "ja": "　ＤＥＦがあがりました。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "scan",
+  "off": 81020,
+  "max": 24,
+  "ja": "　ＢＬＤがあがりました。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "scan",
+  "off": 97010,
+  "max": 35,
+  "ja": ".8%sさんよ、\r私と一緒に戦わないか？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 97023,
+  "max": 22,
+  "ja": "私と一緒に戦わないか？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 97048,
+  "max": 20,
+  "ja": "俺に力を貸してくれ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 97083,
+  "max": 24,
+  "ja": "仲間になってみないかい？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 97119,
+  "max": 30,
+  "ja": "あたしたちのなかまにならない？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 97179,
+  "max": 30,
+  "ja": "俺と一緒に名を上げてみないか？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 97219,
+  "max": 28,
+  "ja": "お力を貸して貰えぬだろうか？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 97280,
+  "max": 28,
+  "ja": "ボクといっしょに戦わないか？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 97360,
+  "max": 16,
+  "ja": "いい条件だろう？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 97421,
+  "max": 6,
+  "ja": "うふ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 97445,
+  "max": 28,
+  "ja": "わたしに従えば間違いないわ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 97499,
+  "max": 18,
+  "ja": "共に戦いませんか？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 97520,
+  "max": 28,
+  "ja": "やあ、僕と一緒に戦わないか？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 97608,
+  "max": 18,
+  "ja": "しないでしょうね？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 97628,
+  "max": 22,
+  "ja": "一緒に闘いませんかぁ？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 97671,
+  "max": 18,
+  "ja": "お仲間にならない？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 97699,
+  "max": 30,
+  "ja": "わしらにご助勢いただけまいか。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 97751,
+  "max": 20,
+  "ja": "悪いようにはしない。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 97799,
+  "max": 14,
+  "ja": "よろしいかな？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "scan",
+  "off": 97816,
+  "max": 35,
+  "ja": "%s殿、我々と共に\r戦おうではないか！"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 97833,
+  "max": 18,
+  "ja": "戦おうではないか！"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 97887,
+  "max": 14,
+  "ja": "一緒に戦おう。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 97924,
+  "max": 28,
+  "ja": "あなたの力を貸してほしいわ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 97967,
+  "max": 32,
+  "ja": "お味方する気持ちはありませんか？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 98000,
+  "max": 32,
+  "ja": "アタシと一緒にくる気はないかい？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 98068,
+  "max": 24,
+  "ja": "オイラと一緒に戦おうよ！"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 98107,
+  "max": 30,
+  "ja": "ひと暴れしてみる気はないかい？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 98147,
+  "max": 26,
+  "ja": "お力を貸して貰えませんか？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 98199,
+  "max": 8,
+  "ja": "どうだ？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 98223,
+  "max": 10,
+  "ja": "入りなよ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 98257,
+  "max": 30,
+  "ja": "歓迎するから、一緒にこないか？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 98307,
+  "max": 34,
+  "ja": "この戦乱の世を静めてもらえないか？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 98377,
+  "max": 18,
+  "ja": "戦ってくれないか？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 98443,
+  "max": 24,
+  "ja": "入らない？　歓迎するよ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 98493,
+  "max": 18,
+  "ja": "力にならねぇだか？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 98545,
+  "max": 22,
+  "ja": "力を貸してくれないか？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 98595,
+  "max": 24,
+  "ja": "力さえあれば歓迎するぜ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 98649,
+  "max": 18,
+  "ja": "を紹介してやるぜ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 98697,
+  "max": 36,
+  "ja": "アデルバッハ様とともに戦いましょう。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 98759,
+  "max": 20,
+  "ja": "力をお貸しください。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 98797,
+  "max": 28,
+  "ja": "一緒にトリスタンにくるんだ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 98857,
+  "max": 36,
+  "ja": "きました。トリスタンにきてください。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 98909,
+  "max": 24,
+  "ja": "地上の楽園をつくるのだ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 98957,
+  "max": 32,
+  "ja": "レニ様の力になってもらえまいか？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 99007,
+  "max": 34,
+  "ja": "わたしと一緒に戦ってくれませんか？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 99051,
+  "max": 34,
+  "ja": "レニ様の力になってもらえませんか？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 99107,
+  "max": 22,
+  "ja": "悪いようにはしないぞ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 99167,
+  "max": 30,
+  "ja": "様にいじめられてみませんかぁ？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 99215,
+  "max": 22,
+  "ja": "アタシが鍛えてやるぞ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 99251,
+  "max": 28,
+  "ja": "僕と一緒に伝説を研究しない？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 99280,
+  "max": 28,
+  "ja": "ガンガス様に仕えてみないか？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 99329,
+  "max": 28,
+  "ja": "カエデ様のお婿様を捜さない？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 99387,
+  "max": 24,
+  "ja": "だったら一緒ににきなよ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 99429,
+  "max": 32,
+  "ja": "カエデ様のお婿様を探しましょう。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 99483,
+  "max": 20,
+  "ja": "仕えてくださらぬか？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 99525,
+  "max": 32,
+  "ja": "おいしいものが一杯食べられるよ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 99591,
+  "max": 20,
+  "ja": "私と一緒にきなさい。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 99633,
+  "max": 30,
+  "ja": "サニス様をもりたててくれぬか？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 99695,
+  "max": 22,
+  "ja": "力になってくれないか？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 99733,
+  "max": 26,
+  "ja": "ドーラ様に仕えてみないか？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 99785,
+  "max": 24,
+  "ja": "手助けをしてくれないか？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 99812,
+  "max": 26,
+  "ja": "私と一緒に戦いましょうよ！"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 99865,
+  "max": 24,
+  "ja": "力になってみる気、ない？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 99892,
+  "max": 34,
+  "ja": "私の下に来い。存分に戦わせてやるぞ"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 99943,
+  "max": 24,
+  "ja": "いただけないでしょうか？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 99968,
+  "max": 32,
+  "ja": "私の力になってくれないだろうか？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 100004,
+  "max": 32,
+  "ja": "イズモにこない？　いいところよ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 100055,
+  "max": 24,
+  "ja": "なっていただけませんか？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 100107,
+  "max": 22,
+  "ja": "オレに力を貸してくれ！"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 100157,
+  "max": 24,
+  "ja": "一緒に戦ってくれないか？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 100195,
+  "max": 30,
+  "ja": "おれたちといっしょに戦おうぜ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 100255,
+  "max": 14,
+  "ja": "ご協力します。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 100348,
+  "max": 24,
+  "ja": "アンタになら力を貸すよ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 100447,
+  "max": 18,
+  "ja": "きみの力になるよ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 100497,
+  "max": 30,
+  "ja": "おう、もちろん、仲間になるぜ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 100553,
+  "max": 34,
+  "ja": "仕方がない、協力してやるとするか。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 100588,
+  "max": 24,
+  "ja": "うん、べつにいーけどー？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 100675,
+  "max": 36,
+  "ja": "たとえ火の中水の中でもお供します！！"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 100733,
+  "max": 16,
+  "ja": "仲間になります。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 100752,
+  "max": 32,
+  "ja": "まぁ、退屈じゃなければ、いいか。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 100832,
+  "max": 16,
+  "ja": "お久しぶりです。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 100873,
+  "max": 32,
+  "ja": "こんなところにいたら、危ないぞ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 100941,
+  "max": 26,
+  "ja": "お母さんが心配してるわよ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 100991,
+  "max": 24,
+  "ja": "わが力、お使いください。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 101047,
+  "max": 22,
+  "ja": "発揮してみせましょう。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 101093,
+  "max": 28,
+  "ja": "いいわ、一緒に戦いましょう。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 101147,
+  "max": 30,
+  "ja": "仲間になるから仲良くしようぜ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 101207,
+  "max": 20,
+  "ja": "微力ながら手伝おう。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 101287,
+  "max": 16,
+  "ja": "当然のことだわ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 101333,
+  "max": 18,
+  "ja": "協力いたしますわ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 101377,
+  "max": 36,
+  "ja": "しょうがない、協力してあげましょう。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 101475,
+  "max": 30,
+  "ja": "喜んで協力させていただきます。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 101508,
+  "max": 34,
+  "ja": "カエデさまぁ。お慕いしております。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 101544,
+  "max": 34,
+  "ja": "アデルバッハ、修行は進んでいるか？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 101620,
+  "max": 24,
+  "ja": "もちろん、仲間になるわ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 101683,
+  "max": 18,
+  "ja": "うむ、協力しよう。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 101737,
+  "max": 24,
+  "ja": "もちろん、仲間になるよ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 101777,
+  "max": 30,
+  "ja": "もちろん、協力させて頂きます。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 101835,
+  "max": 20,
+  "ja": "しょうがないわねぇ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 101887,
+  "max": 12,
+  "ja": "力になろう。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 101900,
+  "max": 30,
+  "ja": "アタシでよければ、力になるよ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 101932,
+  "max": 34,
+  "ja": "マリエル！　もちろん、協力するよ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 101991,
+  "max": 22,
+  "ja": "もちろん、協力するわ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 102049,
+  "max": 12,
+  "ja": "協力しよう。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 102089,
+  "max": 26,
+  "ja": "くれるなら、仲間になろう。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 102152,
+  "max": 28,
+  "ja": "わかりました。協力しますわ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 102215,
+  "max": 18,
+  "ja": "喜んで協力するよ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 102265,
+  "max": 32,
+  "ja": "なりましたからな。協力しますぞ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 102368,
+  "max": 34,
+  "ja": "わかりました。仲間になりましょう。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 102487,
+  "max": 30,
+  "ja": "報奨はたっぷりいただくからな。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 102539,
+  "max": 20,
+  "ja": "手伝おうじゃないか。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 102560,
+  "max": 18,
+  "ja": "おう、まかせとけ！"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 102615,
+  "max": 20,
+  "ja": "協力させていただく。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 102636,
+  "max": 30,
+  "ja": "俺が仲間になれば、百人力だぜ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 102691,
+  "max": 26,
+  "ja": "あたしには窮屈すぎるのさ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 102755,
+  "max": 14,
+  "ja": "ごめんなさい。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 102799,
+  "max": 34,
+  "ja": "よく知らないので、信用できないわ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 102872,
+  "max": 24,
+  "ja": "えー、どーしよっかなー？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 102923,
+  "max": 14,
+  "ja": "思えませんが？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 102955,
+  "max": 22,
+  "ja": "私が忘れるとお思いか？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 102992,
+  "max": 24,
+  "ja": "オイラ、戦う気おきねー。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 103045,
+  "max": 32,
+  "ja": "世の中を平和にするとは思えない。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 103093,
+  "max": 26,
+  "ja": "今は戦う気がおきないんだ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 103120,
+  "max": 34,
+  "ja": "あんなアバズレ女の下につく気はない"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 103171,
+  "max": 26,
+  "ja": "カンスケ殿とは馬が合わぬ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 103363,
+  "max": 18,
+  "ja": "え？　カンシンよ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 103462,
+  "max": 34,
+  "ja": "わたくしのプライドが許しませんわ！"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 103511,
+  "max": 22,
+  "ja": "まだ活動の時ではない。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 103569,
+  "max": 14,
+  "ja": "ダメだってぇ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 103603,
+  "max": 20,
+  "ja": "行く気はありません。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 103624,
+  "max": 30,
+  "ja": "いまさらイズモに戻る気はない。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 103683,
+  "max": 16,
+  "ja": "出られたもんだ！"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 103729,
+  "max": 14,
+  "ja": "行きたくない。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 103769,
+  "max": 18,
+  "ja": "すぐに消えうせよ！"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 103813,
+  "max": 14,
+  "ja": "受けませんわ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 103828,
+  "max": 28,
+  "ja": "まだまだ私の出番じゃないね。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 103881,
+  "max": 22,
+  "ja": "働く気にはなれないね。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 103921,
+  "max": 28,
+  "ja": "俺を捕まえにきたんだろうが。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 103952,
+  "max": 18,
+  "ja": "戦いは嫌いなんだ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 103991,
+  "max": 16,
+  "ja": "男が嫌いなんだ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 104095,
+  "max": 18,
+  "ja": "戦うつもりはない。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 104145,
+  "max": 20,
+  "ja": "だれが仲間になるか！"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 104168,
+  "max": 28,
+  "ja": "イヤよ。出直してらっしゃい。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 104200,
+  "max": 26,
+  "ja": "申し訳ないが、お断り申す。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 104237,
+  "max": 20,
+  "ja": "トリスタンの犬ども！"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 104260,
+  "max": 32,
+  "ja": "きさまの頼みなぞ、聞けるもんか！"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 104296,
+  "max": 30,
+  "ja": "すまん。今は戦う気になれない。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 104328,
+  "max": 34,
+  "ja": "ごめんなさい。今はその気はないわ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 104364,
+  "max": 32,
+  "ja": "悪いね、今はその気になれないよ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 104400,
+  "max": 26,
+  "ja": "悪いが、私は女嫌いなんだ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 104428,
+  "max": 32,
+  "ja": "トラッドノアなんかに行くもんか！"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 104509,
+  "max": 12,
+  "ja": "今回は断る。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 104557,
+  "max": 24,
+  "ja": "戻るつもりはありませんぞ"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 104597,
+  "max": 26,
+  "ja": "トパーズなぞにいくもんか！"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 104639,
+  "max": 22,
+  "ja": "今はその気じゃないね。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "scan",
+  "off": 104664,
+  "max": 28,
+  "ja": "あ～ら、そう？　残念ねぇ…。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 104723,
+  "max": 24,
+  "ja": "連絡してくれ。待ってる。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 104775,
+  "max": 32,
+  "ja": "誘いが受けられないっていうの？！"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 104808,
+  "max": 16,
+  "ja": "えー、なんでー？"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 105032,
+  "max": 30,
+  "ja": "断るのかい？　ちぇ、残念だな。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 105139,
+  "max": 16,
+  "ja": "後悔しますわよ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 105189,
+  "max": 8,
+  "ja": "残念ダ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 105247,
+  "max": 24,
+  "ja": "食事に困らないのじゃぞ！"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "scan",
+  "off": 105272,
+  "max": 59,
+  "ja": "ちぇ～っ、残念だなぁ。\rせっかく、友達になれると思ったのに…"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 105332,
+  "max": 12,
+  "ja": "愚か者めが！"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 105397,
+  "max": 20,
+  "ja": "イイ度胸してるわね。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 105460,
+  "max": 34,
+  "ja": "ああ、フィオーネ様にしかられるぅ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 105555,
+  "max": 10,
+  "ja": "バカねぇ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 105568,
+  "max": 28,
+  "ja": "まあ、無理にとは言わないさ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 105600,
+  "max": 28,
+  "ja": "あとで後悔しても遅いんだぜ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "scan",
+  "off": 105632,
+  "max": 55,
+  "ja": "ええ～！　そんなぁ。\rまたマリーアさんにしかられますぅ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 105653,
+  "max": 34,
+  "ja": "またマリーアさんにしかられますぅ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 105688,
+  "max": 14,
+  "ja": "無念でござる。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 105720,
+  "max": 16,
+  "ja": "ダメか。残念だ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 105775,
+  "max": 10,
+  "ja": "待ってる。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 105788,
+  "max": 22,
+  "ja": "そうですか。残念です。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 105821,
+  "max": 24,
+  "ja": "気が変わったら教えてね。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 105877,
+  "max": 12,
+  "ja": "残念ですわ。"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "scan",
+  "off": 115282,
+  "max": 12,
+  "ja": "Xp紅い森の党"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "nul",
+  "off": 115284,
+  "max": 10,
+  "ja": "紅い森の党"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "scan",
+  "off": 136668,
+  "max": 9,
+  "ja": "9形塗度<`"
+ },
+ {
+  "file": "/TA_MAIN.BIN",
+  "kind": "scan",
+  "off": 136884,
+  "max": 9,
+  "ja": "9形塗度4`"
+ }
+]

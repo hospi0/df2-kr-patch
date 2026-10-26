@@ -189,6 +189,12 @@ def main():
             for _fn, _fo, _fl in _L[2]:
                 if _fn == r.get('field'):
                     mx = min(mx, _fl); break
+        if r['file'] == '/JOB.BIN':
+            # ★★★JOB.BIN = 192 B 묶음 × 17 — 이름 18 B × 10(+0x00~0xB3) + «성장률 u16 × 6»(+0xB4~0xBF: HP MP Str Def Int Bld)
+            #   예전엔 `max` 가 «다음 문자열까지»라 묶음 마지막 이름이 성장률 12 B 를 0 으로 밀었다
+            #   → 레벨이 올라도 Bld 만 오름(2026-10-26 하스피 실기, 스테이트 램 0x06052C10 로 확인)
+            rel = r['off'] % 192
+            mx = min(mx, rel // 18 * 18 + 18 - rel, 0xB4 - rel)
         if len(b) > mx:
             over.append((k, len(b), mx)); continue
         d = get(r['file'])
@@ -340,6 +346,10 @@ def main():
                 d[o:o + ln] = b[:ln] + b' ' * (ln - len(b[:ln]))
                 stat['병종명'] += 1
 
+    if '/JOB.BIN' in buf:                                    # ★성장률 블록은 원본 그대로여야 한다
+        j, o = buf['/JOB.BIN'], orig('/JOB.BIN')
+        bad = [g for g in range(len(o) // 192) if j[g * 192 + 0xB4:g * 192 + 0xC0] != o[g * 192 + 0xB4:g * 192 + 0xC0]]
+        assert not bad, ('⛔ JOB.BIN 성장률 블록이 바뀜', bad)
     for f, d in buf.items():
         open(os.path.join(OUT, f.lstrip('/')), 'wb').write(bytes(d))
     print('되넣기: %s' % ', '.join('%s %d' % (k, v) for k, v in sorted(stat.items())))

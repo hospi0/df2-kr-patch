@@ -152,7 +152,9 @@ def check(i, ja, ko, budget, mode='sjis'):
         half = sorted(set(c for c in CTRL.sub('', ko) if c.isascii()))
         if half:
             bad.append('⛔.EVE 는 반각을 못 쓴다 %s' % ''.join(half))
-    if b > budget:
+    # ★2026-12-22 `.EVE` 는 파일을 다시 짜고 주소를 고친다(tools/eve_ptr.py) — 바이트 예산 없음.
+    #   줄 나누기·쪽 나누기도 빌더(tools/eve_layout.py)가 한다. ⛔문장을 줄이지 않는다.
+    if b > budget and mode != 'eve':
         bad.append('예산 %dB > %dB' % (b, budget))
     if mode == 'eve':
         # ★`<0D>` 는 «개수»를 맞추면 안 된다 — 게임이 **폭 18자로 자동 줄바꿈**하고,
@@ -160,7 +162,7 @@ def check(i, ja, ko, budget, mode='sjis'):
         # ⚠️상한은 «원문 줄 수»가 아니라 **창의 줄 수**다. 원문이 1줄이어도
         #   창이 3줄이면 2줄짜리 번역은 멀쩡하다. (원문이 창을 넘는 8건은 원문을 상한으로)
         a, b2 = eve_lines(ja), eve_lines(ko)
-        if b2 > max(a, EVE_H):
+        if False and b2 > max(a, EVE_H):     # ★12-22 쪽 나누기는 빌더가 한다
             bad.append('창을 넘음 %d -> %d줄 (창 %d자×%d줄)' % (a, b2, EVE_W, EVE_H))
         f = lambda t: sorted(x for x in CTRL.findall(t) if x != '<0D>')
         if f(ja) != f(ko):
@@ -169,7 +171,7 @@ def check(i, ja, ko, budget, mode='sjis'):
         bad.append('제어코드 다름 %s -> %s' % (CTRL.findall(ja), CTRL.findall(ko)))
     if sorted(FMT.findall(ja)) != sorted(FMT.findall(ko)):
         bad.append('서식 다름 %s -> %s' % (FMT.findall(ja), FMT.findall(ko)))
-    if ko.count(NL) > ja.count(NL):
+    if mode != 'eve' and ko.count(NL) > ja.count(NL):
         bad.append('줄 수 늘어남 %d -> %d' % (ja.count(NL), ko.count(NL)))
     # ★★«고정 격자» 문자열만 줄 단위로 잰다.
     #   판별 = 원문이 예산을 **정확히** 채우고 줄이 둘 이상이며 **모든 줄 길이가 같다**.
@@ -187,6 +189,31 @@ def check(i, ja, ko, budget, mode='sjis'):
                 if nbytes(b3) > nbytes(a):
                     bad.append('%d번째 줄이 김 %dB > %dB' % (k + 1, nbytes(b3), nbytes(a)))
     return bad
+
+
+_JPB = {}
+
+
+def ui_too_wide(i, ja, ko):
+    """★12-22 대사창(원래 끝 15 00) 밖 문자열 중 «원문 한 줄 8자 이하»(메뉴·제목·칸)는
+    폭(px, 전각 12·반각 6)이 원문 줄 폭을 넘으면 안 된다 — 창·칸이 원문 폭에 고정
+    (하스피 «마법 목록» 메뉴 창 넘침). 대사·긴 문장은 해당 없음."""
+    if '@' not in i or '.EVE' in i:
+        return False
+    f, off = i.split('@'); off = int(off)
+    if f not in _JPB:
+        _JPB[f] = open(os.path.join(ROOT, 'work', 'jp', f.lstrip('/')), 'rb').read()
+    d = _JPB[f]
+    t = next((x for x in range(off, min(len(d), off + 600)) if d[x] in (0, 0x15)), None)
+    if t is None or d[t] == 0x15:
+        return False
+    px = lambda s: sum(6 if c.isascii() else 12 for c in CTRL.sub('', s))
+    jl, kl = ja.split(NL), ko.split(NL)
+    if max(len(CTRL.sub('', x)) for x in jl) > 8:
+        return False
+    if len(kl) != len(jl):
+        return True
+    return any(px(b) > px(a) for a, b in zip(jl, kl))
 
 
 def tr_rows(cor):
@@ -238,6 +265,10 @@ def main():
             nbad += 1; continue
         kr[i] = ko; ntr += 1
     files = sorted(glob.glob(os.path.join(SRC, '**', '*.tsv'), recursive=True))
+    _sp = os.path.join(ROOT, 'work', 'space_restore.json')
+    SPACE = json.load(io.open(_sp, encoding='utf-8')) if os.path.exists(_sp) else {}
+    nsp = [0]
+    OVER = {}
     for p in files:
         for l in list(io.open(p, encoding='utf-8'))[1:]:
             c = (l.rstrip('\r\n').split('\t') + [''] * 6)[:6]
@@ -247,14 +278,27 @@ def main():
             if i not in cor:
                 miss.append((os.path.basename(p), i)); continue
             ja, budget, mode = cor[i]
+            # ★trim.py 가 지운 띄어쓰기를 되살린 문장(tools/restore_spaces.py)을 먼저 써 본다.
+            #   실행 파일처럼 아직 예산이 있는 갈래는 넘치면 지금 문장을 둔다.
+            r = SPACE.get(i)
+            if r and r != ko and ui_too_wide(i, ja, r):
+                r = None                                # 메뉴·제목·칸은 원문 폭을 넘기지 않는다
+            if r and r != ko and not check(i, ja, r, budget, mode):
+                ko = r; nsp[0] += 1
             e = check(i, ja, ko, budget, mode)
+            # ★12-22 실행 파일(평문 SJIS) 줄이 «예산만» 넘치면 버리지 말고 옮기기 대상으로 넘긴다
+            #   (insert.relocate_exe 가 묶음 다시 채우기로 넣는다). ⛔버리면 그 줄이 일본어로 남는다.
+            if e and mode != 'eve' and all(x.startswith('예산') for x in e) and not i.endswith(('.name', '.kind', '.desc1', '.desc2', '.target')) and '@' in i:
+                OVER[i] = ko
+                kr[i] = ko
+                continue
             if e:
                 bad.append((os.path.basename(p), i, ja[:24], ko[:24], '; '.join(e))); continue
             if i in kr and kr[i] != ko:
                 dup += 1
             kr[i] = ko
-    print('번역표 모듈 %d행(검사 실패 %d) + 번역 TSV %d개 -> 유효 %d행'
-          % (ntr, nbad, len(files), len(kr)))
+    print('번역표 모듈 %d행(검사 실패 %d) + 번역 TSV %d개 -> 유효 %d행 (띄어쓰기 되살림 %d / 후보 %d)'
+          % (ntr, nbad, len(files), len(kr), nsp[0], len(SPACE)))
     if miss:
         print('\n★코퍼스에 없는 id %d개' % len(miss))
         for x in miss[:8]:
@@ -269,6 +313,8 @@ def main():
     if dup:
         print('\n⚠️같은 id 에 다른 번역 %d건 (뒤엣것을 썼다)' % dup)
     json.dump(kr, io.open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.dump(OVER, io.open(os.path.join(ROOT, 'work', 'kr_over.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print('예산만 넘쳐 옮기기로 넘긴 실행 파일 줄 %d' % len(OVER))
     print('\n-> %s' % OUT)
 
 

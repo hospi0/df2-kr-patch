@@ -115,6 +115,14 @@ def strip_indent(ko):
         return l.startswith('　 ')
     return '|'.join(l if keep(l) else re.sub(r'^[　 ]+', '', l) for l in lines)
 
+def addr_tail(d, off):
+    """off 가 «램 주소 워드의 중간»이면 다음 4정렬 경계까지 남은 바이트 수, 아니면 0"""
+    if off % 4 == 0:
+        return 0
+    v = struct.unpack_from('>I', d, off & ~3)[0]
+    return 4 - off % 4 if 0x06000000 <= v < 0x06100000 or 0x00200000 <= v < 0x00300000 else 0
+
+
 EXE_WIN_PX, EXE_WIN_LINES = 216, 3
 
 
@@ -503,6 +511,11 @@ def main():
         lead = 0
         while lead < len(raw) and raw[lead] < 0x20:
             lead += 1
+        # ★12-28 하스피 실기 크래시(내정 → 성 정보): 추출기가 문자열 앞 «함수 주소의 끝 바이트 0x20»을 공백 글자로 오인한 자리
+        #   (NAI@31471 = 06061720 의 20). 들여쓰기 삭제가 그 바이트를 지워 글자가 한 칸 당겨지고 주소가 06061789 로 깨졌다.
+        #   ⇒ 4정렬이 아닌 자리에서 시작하고 그 워드가 램 주소면, 다음 경계까지는 원본 바이트를 그대로 둔다.
+        tail = addr_tail(orig(f), off)
+        lead = max(lead, tail)
         pre = raw[:lead]
         ko = kr[k]
         if k in UI_NUL and '|' not in ko:
